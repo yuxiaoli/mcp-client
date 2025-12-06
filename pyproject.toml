@@ -1,0 +1,18 @@
+[tool.poetry]
+name = "mcp-client"
+version = "0.1.0"
+description = "MCP Client project"
+authors = ["Trae <trae@example.com>"]
+readme = "README.md"
+packages = [{include = "mcp_client", from = "src"}]
+
+[tool.poetry.dependencies]
+python = "^3.10"
+python-dotenv = "^1.2.1"
+
+[tool.poetry.scripts]
+mcp-client = "mcp_client.main:main"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

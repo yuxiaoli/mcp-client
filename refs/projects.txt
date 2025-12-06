@@ -1,0 +1,2 @@
+https://github.com/chrishayuk/mcp-cli
+https://github.com/adhikasp/mcp-client-cli

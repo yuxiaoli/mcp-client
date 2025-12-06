@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "default": {
+      "url": "http://localhost:3000"
+    }
+  },
+  "defaultProvider": "openai",
+  "defaultModel": "gpt-4o-mini"
+}
